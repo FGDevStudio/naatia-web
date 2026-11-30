@@ -7,18 +7,22 @@ export const socialLinks = [
  {name:"TikTok",href:"https://www.tiktok.com/@naatiamx"},
  {name:"YouTube",href:"https://www.youtube.com/@naatiamx"}
 ];
+
+// Use a verified public business number in international format (52 + 10 digits).
+export const WHATSAPP_NUMBER = (process.env.NEXT_PUBLIC_NAATIA_WHATSAPP || "").replace(/\D/g,"");
+export const HAS_WHATSAPP = /^52\d{10}$/.test(WHATSAPP_NUMBER);
+export function contactUrl(message:string){return HAS_WHATSAPP ? "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message) : INSTAGRAM;}
 export const packages = [
- {id:"start",name:"Naatia Start",price:2990,time:"3 a 5 días hábiles",description:"Para que tu negocio tenga una presencia profesional en internet.",features:["Página web de hasta 5 secciones","Diseño adaptable a celulares","Botón de contacto por WhatsApp","Ubicación con Google Maps","Enlaces a redes sociales","SEO técnico básico","1 ronda de modificaciones"]},
- {id:"business",name:"Naatia Business",price:4990,time:"5 a 7 días hábiles",description:"Un sitio más completo para mostrar tus servicios y recibir consultas.",features:["Hasta 5 páginas internas","Diseño acorde a tu identidad","Formularios de contacto","Integración con WhatsApp","Galería de servicios o proyectos","SEO básico y medición de visitas","2 rondas de modificaciones"],featured:true},
- {id:"catalog",name:"Naatia Catalog",price:6490,time:"7 a 10 días hábiles",description:"Muestra tus productos y recibe pedidos sin una tienda con pagos en línea.",features:["Catálogo de hasta 30 productos","Categorías y buscador","Pedidos por WhatsApp","Diseño adaptable a celulares","Información y fotos de productos","2 rondas de modificaciones"]}
+ {id:"start",name:"Naatia Esencial",price:2990,time:"3 a 5 días hábiles",description:"Una presencia digital profesional, lista para presentar tu negocio.",features:["1 página de hasta 5 secciones","Diseño adaptable a celulares","Botón de WhatsApp, ubicación y redes","SEO técnico básico","Dominio estándar y alojamiento básico por 12 meses","1 ronda de modificaciones"]},
+ {id:"business",name:"Naatia Profesional",price:5990,time:"5 a 8 días hábiles",description:"Ideal para empresas que necesitan mostrar servicios y recibir cotizaciones.",features:["Hasta 5 páginas internas","Diseño acorde a tu identidad","Galería de servicios o proyectos","Contacto por WhatsApp y formulario cuando aplique","SEO técnico y configuración de medición","Dominio estándar y alojamiento básico por 12 meses","2 rondas de modificaciones"],featured:true},
+ {id:"catalog",name:"Naatia E-commerce",price:12990,time:"10 a 20 días hábiles",description:"Una tienda en línea para recibir pedidos y vender tus productos.",features:["Catálogo inicial de hasta 20 productos","Carrito y configuración de pagos","Configuración básica de envíos","Panel de administración y capacitación","Diseño adaptable a celulares","2 rondas de modificaciones"]}
 ] as const;
 export const maintenance = [
- {id:"care",name:"Naatia Care",price:299,features:["Alojamiento básico compatible con el proyecto","Monitoreo de disponibilidad","Soporte técnico limitado"]},
- {id:"plus",name:"Naatia Plus",price:599,features:["Todo lo incluido en Care","Hasta 1 hora de modificaciones al mes"]},
- {id:"pro",name:"Naatia Pro",price:999,features:["Todo lo incluido en Plus","Hasta 2 horas totales de modificaciones al mes","Reporte mensual de rendimiento"]}
+ {id:"care",name:"Naatia Care",price:399,features:["Alojamiento básico compatible","Monitoreo de disponibilidad","Hasta 30 minutos de cambios al mes"]},
+ {id:"plus",name:"Naatia Plus",price:799,features:["Todo lo incluido en Care","Hasta 90 minutos totales de cambios al mes","Actualizaciones y respaldos cuando apliquen"]}
 ] as const;
 export const extras = [
- ["Página adicional","$600"],["Configuración de correo corporativo","$350"],["Configuración de Google Business Profile","$700"],["20 productos adicionales","$600"],["Redacción de contenido","$500"],["Integración de agenda externa","$800"],["Página en segundo idioma","Desde $900"],["Modificaciones adicionales","Desde $350"]
+ ["Renovación anual básica de dominio y hosting","$1,490"],["Página adicional","$750"],["Configuración de correo corporativo","Desde $490"],["Configuración de Google Business Profile","$990"],["Landing page adicional","$1,990"],["Integración de agenda externa","Desde $1,490"],["SEO mensual","Desde $2,490"]
 ] as const;
 export const demos = [
  {slug:"clinica-dental",name:"Clínica dental",type:"Salud",description:"Una web limpia que presenta tratamientos, equipo y vías de contacto.",palette:"dental"},

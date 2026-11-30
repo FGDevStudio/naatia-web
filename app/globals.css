@@ -325,3 +325,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .hero-note{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* Commercial launch refinements */
+.hero .hero-copy h1{font-size:clamp(42px,5.7vw,76px);letter-spacing:-.055em;line-height:1.06}
+.hero-copy .direct-contact{display:inline-flex;margin-top:18px;color:var(--brand-dark);font-weight:800;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.price-from{display:inline-block;font-size:12px;color:var(--sub);margin-right:5px}
+.contact-summary{background:#edf5f2;padding:20px;border:1px solid #dce8e3;border-radius:14px;margin:18px 0;color:#142c32}
+.contact-summary strong{font-size:18px}.contact-summary p{margin:8px 0;color:#506267;line-height:1.6}.contact-summary small{color:#506267}
+.quote-form .form-submit{width:100%}.quote-form .text-link{margin-top:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
