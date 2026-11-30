@@ -1,0 +1,439 @@
+FAIL 7a app/globals.css:19 pure #fff: color: #fff (.btn-primary) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:21 pure #fff: background: #fff (.btn-outline) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:23 pure #fff: background: #fff (.btn-light) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:27 pure #fff: color: #fff (.skip) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:41 pure #fff: background: #fff (.nav-toggle) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:56 pure #fff: background: #fff (.main-monitor) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:59 pure #fff: background: #fff (.monitor-content) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:67 pure #fff: color: #fff (.monitor-hero b) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:74 pure #fff: background: #fff (.mock-phone) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:81 pure #fff: color: white (.mock-phone b) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:82 pure #fff: background: #fff (.hero-chip) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:84 pure #fff: background: #fff (.trust-strip) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:89 pure #fff: background: #fff (.problem-section) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:91 pure #fff: background: #fff (.problem-card) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:99 pure #fff: background: #fff (.benefit) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:103 pure #fff: background: #fff (.pricing-section) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:105 pure #fff: background: #fff (.price-card) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:107 pure #fff: color: #fff (.featured-ribbon) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:128 pure #fff: background: #fff (.demo-card) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:143 pure #fff: color: #fff (.demo-browser small) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:144 pure #fff: background: #fff (.demo-website) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:156 pure #fff: color: #fff (.demo-site-button) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:157 pure #fff: background: #fff (.demo-phone) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:166 pure #fff: background: #fff (.steps-section) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:174 pure #fff: background: #fff (.maintenance-card) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:182 pure #fff: background: #fff (.faq-section) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:203 pure #fff: background: #fff (.contact-panel) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:211 pure #fff: background: #fff (.form-grid input,.form-grid select,.form-grid textarea) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:223 pure #fff: color: #fff (.final-cta) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:228 pure #fff: background: #fff (.site-footer) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:236 pure #fff: background: #fff (.demo-detail-hero) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:248 pure #fff: background: #fff (.detail-services) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:255 pure #fff: background: #fff (.legal-page) | fix: Tint the base toward the anchor hue
+FAIL 7a app/globals.css:270 pure #fff: background: #fff (.nav-links) | fix: Tint the base toward the anchor hue
+FAIL 19 components/QuoteForm.tsx:13 dash "—" in copy | fix: A comma, a colon, a full stop or parentheses; never a dash
+FAIL 30a app/page.tsx:57 emoji passed as an icon: ↗ | fix: One icon library, a custom SVG, or the word alone
+FAIL 30a components/DemoPreview.tsx:8 emoji passed as an icon: ✳ | fix: One icon library, a custom SVG, or the word alone
+FAIL 34 app/globals.css:1 no overflow-x: clip on html and body | fix: overflow-x: clip on both html and body
+FAIL 39a app/globals.css:7 disabled via opacity alone on button:disabled | fix: Three disabled channels: fill, ink and cursor, plus the disabled attribute
+FAIL 39a app/globals.css:214 focus state via border on .form-grid input:focus,.form-grid textarea:focus,.form-grid select:focus | fix: Focus ring via outline, not border
+FAIL 40 http://localhost:3123/:1 [1280px] contrast 3.99:1 against the pixels behind < 4.5:1 on span "Tu negocio en internet" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/:1 [1280px] contrast 3.14:1 against the pixels behind < 4.5:1 on small "UNA PRESENCIA QUE GENERA" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/:1 [1280px] contrast 3.66:1 against the pixels behind < 4.5:1 on em "Cuidado que inspira conf" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/:1 [1280px] contrast 4.10:1 against the pixels behind < 4.5:1 on span.demo-site-button "Conocer servicios ↗" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/:1 [1440px] a field's edge is under 3:1 against what surrounds it: select 1.69:1 | fix: Draw the field in --color-muted, or fill it a step off the surface it sits on
+FAIL 40 http://localhost:3123/demostraciones/clinica-dental:1 [1280px] contrast 4.26:1 against the pixels behind < 4.5:1 on span "/ Clínica dental" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/demostraciones/clinica-dental:1 [1280px] contrast 3.87:1 against the pixels behind < 4.5:1 on span.demo-tag "DEMOSTRACIÓN DE DISEÑO ·" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/demostraciones/clinica-dental:1 [1280px] contrast 3.66:1 against the pixels behind < 4.5:1 on em "Cuidado que inspira conf" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/demostraciones/clinica-dental:1 [1280px] contrast 4.10:1 against the pixels behind < 4.5:1 on span.demo-site-button "Conocer servicios ↗" | fix: Raise the contrast to threshold
+FAIL 40 http://localhost:3123/demostraciones/clinica-dental:1 [1280px] contrast 4.38:1 against the pixels behind < 4.5:1 on small "Elemento ilustrativo, si" | fix: Raise the contrast to threshold
+FAIL 44b http://localhost:3123/:1 [1280px] primary CTA below the 1280x800 fold (bottom 812px) | fix: Trim hero padding so the CTA fits the fold
+FAIL 47a app/globals.css:58 re-drawn chrome selector .browser-dots | fix: Use a real screenshot in a figure
+FAIL 47a app/page.tsx:46 re-drawn chrome class "browser-dots" (class="browser-dots") | fix: Use a real screenshot in a figure
+FAIL 48 app/globals.css:5 font-family literal "Arial,Helvetica,sans-serif" on body | fix: Lift the value into the token block
+FAIL 48 app/globals.css:10 colour literal #916d38 outside tokens (color on .eyebrow) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:11 colour literal #0a9c80 outside tokens (background on .eyebrow-dot) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:19 colour literal #fff outside tokens (color on .btn-primary) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:21 colour literal #a6c9be outside tokens (border on .btn-outline) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:21 colour literal #155e59 outside tokens (color on .btn-outline) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:21 colour literal #fff outside tokens (background on .btn-outline) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:22 colour literal #f2faf7 outside tokens (background on .btn-outline:hover) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:23 colour literal #fff outside tokens (background on .btn-light) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:23 colour literal #fff outside tokens (border on .btn-light) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:23 colour literal #075b54 outside tokens (color on .btn-light) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:24 colour literal #e6f4ed outside tokens (background on .btn-light:hover) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:25 colour literal #08675e outside tokens (color on .text-link) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:27 colour literal #075c54 outside tokens (background on .skip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:27 colour literal #fff outside tokens (color on .skip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:29 colour literal #058f7e outside tokens (outline on a:focus-visible,button:focus-…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:31 colour literal rgba(255,255,255,.98) outside tokens (background on .site-header) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:31 colour literal #e1e9e5 outside tokens (border-bottom on .site-header) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:34 colour literal #152323 outside tokens (background on .brand img) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:36 colour literal #5b6d70 outside tokens (color on .brand small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:38 colour literal #344b50 outside tokens (color on .nav-links a) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:41 colour literal #fff outside tokens (background on .nav-toggle) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:42 colour literal #1b4845 outside tokens (background on .nav-toggle span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:44 colour literal #fdfdfb outside tokens (background on .hero) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:44 colour literal #f6faf7 outside tokens (background on .hero) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:44 colour literal #eaf3ee outside tokens (background on .hero) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:44 colour literal #e5eee8 outside tokens (border-bottom on .hero) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:48 colour literal #455a5e outside tokens (color on .hero-description) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:49 colour literal #c5a16e outside tokens (border-left on .hero-price) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:50 colour literal #58696a outside tokens (color on .hero-price>span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:52 colour literal #486061 outside tokens (color on .hero-price small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:54 colour literal #556b6b outside tokens (color on .hero-note) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:56 colour literal #fff outside tokens (background on .main-monitor) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:56 colour literal #23373d outside tokens (border on .main-monitor) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:56 colour literal rgba(17,61,51,.13) outside tokens (box-shadow on .main-monitor) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:57 colour literal #eff3f2 outside tokens (background on .monitor-bar) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:57 colour literal #657775 outside tokens (color on .monitor-bar) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:58 colour literal #c2d2cb outside tokens (background on .browser-dots i) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:58 colour literal #c8ae75 outside tokens (background on .browser-dots i:first-child) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:59 colour literal #fff outside tokens (background on .monitor-content) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:60 colour literal #536c6c outside tokens (color on .monitor-top) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:61 colour literal #1c4642 outside tokens (color on .monitor-logo) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:64 colour literal #b48a50 outside tokens (color on .monitor-hero small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:66 colour literal #586c6c outside tokens (color on .monitor-hero span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:67 colour literal #0d7065 outside tokens (background on .monitor-hero b) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:67 colour literal #fff outside tokens (color on .monitor-hero b) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:68 colour literal #dfefea outside tokens (background on .monitor-abstract) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:68 colour literal #d2e0d8 outside tokens (background on .monitor-abstract) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:69 colour literal #15776f outside tokens (background on .monitor-abstract i) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:69 colour literal #79b7a6 outside tokens (background on .monitor-abstract i) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:70 colour literal #d4b88c outside tokens (background on .monitor-abstract i:nth-child…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:70 colour literal #f0dfc8 outside tokens (background on .monitor-abstract i:nth-child…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:71 colour literal #f2f7f4 outside tokens (background on .monitor-abstract i:nth-child…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:72 colour literal #e8efeb outside tokens (border-top on .monitor-pill-row) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:73 colour literal #516b6a outside tokens (color on .monitor-pill-row span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:73 colour literal #f2f7f3 outside tokens (background on .monitor-pill-row span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:74 colour literal #203439 outside tokens (border on .mock-phone) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:74 colour literal #fff outside tokens (background on .mock-phone) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:74 colour literal rgba(14,52,41,.24) outside tokens (box-shadow on .mock-phone) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:75 colour literal #26383a outside tokens (background on .mock-notch) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:77 colour literal #e4f2e9 outside tokens (background on .mock-phone-art) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:77 colour literal #92bdb2 outside tokens (background on .mock-phone-art) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:78 colour literal #167d70 outside tokens (background on .mock-phone-art i) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:80 colour literal #536c6b outside tokens (color on .mock-phone span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:81 colour literal #0b7367 outside tokens (background on .mock-phone b) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:82 colour literal #fff outside tokens (background on .hero-chip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:82 colour literal #d7e8e0 outside tokens (border on .hero-chip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:82 colour literal #38605c outside tokens (color on .hero-chip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:82 colour literal rgba(17,60,49,.08) outside tokens (box-shadow on .hero-chip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:84 colour literal #fff outside tokens (background on .trust-strip) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:86 colour literal #405b5e outside tokens (color on .trust-grid span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:87 colour literal #0a7669 outside tokens (color on .trust-grid span:before) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:89 colour literal #fff outside tokens (background on .problem-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:91 colour literal #fff outside tokens (background on .problem-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:92 colour literal #b38f5c outside tokens (color on .problem-num) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:94 colour literal #526569 outside tokens (color on .problem-card p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:95 colour literal #eff5f2 outside tokens (background on .benefits-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:97 colour literal #4a6163 outside tokens (color on .benefit-layout>div:first-chi…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:99 colour literal #fff outside tokens (background on .benefit) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:99 colour literal #d9e5df outside tokens (border on .benefit) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:100 colour literal #0d756d outside tokens (color on .benefit-icon) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:103 colour literal #fff outside tokens (background on .pricing-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:105 colour literal #d8e4de outside tokens (border on .price-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:105 colour literal #fff outside tokens (background on .price-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:106 colour literal #f2faf6 outside tokens (background on .price-card.featured) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:106 colour literal #1f907c outside tokens (border on .price-card.featured) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:107 colour literal #0c7469 outside tokens (background on .featured-ribbon) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:107 colour literal #fff outside tokens (color on .featured-ribbon) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:109 colour literal #52666a outside tokens (color on .price-card-top>p:first-of-ty…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:112 colour literal #536a69 outside tokens (color on .price-suffix) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:113 colour literal #46665f outside tokens (color on .price-time) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:113 colour literal #e5f2ec outside tokens (background on .price-time) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:115 colour literal #405559 outside tokens (color on .price-card li,.maintenance-c…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:116 colour literal #0a7669 outside tokens (color on .price-card li span,.maintena…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:118 colour literal #53666b outside tokens (color on .price-disclaimer) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:121 colour literal #56666b outside tokens (color on .extra-services p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:123 colour literal #40575b outside tokens (color on .extras-list div) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:124 colour literal #19443f outside tokens (color on .extras-list strong) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:126 colour literal #eef4f1 outside tokens (background on .demos-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:128 colour literal #fff outside tokens (background on .demo-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:128 colour literal #d6e3dd outside tokens (border on .demo-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:130 colour literal #8b6b41 outside tokens (color on .demo-disclaimer) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:132 colour literal #52656a outside tokens (color on .demo-card p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:136 colour literal #dfe9e7 outside tokens (background on .demo-preview) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:137 colour literal #3a898a outside tokens (--demo on .demo-preview.dental) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:137 colour literal #e8f5f2 outside tokens (--demo-soft on .demo-preview.dental) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:138 colour literal #a77d48 outside tokens (--demo on .demo-preview.build) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:138 colour literal #f5ebdf outside tokens (--demo-soft on .demo-preview.build) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:139 colour literal #33444f outside tokens (--demo on .demo-preview.auto) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:139 colour literal #e5ebee outside tokens (--demo-soft on .demo-preview.auto) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:141 colour literal #2a4141 outside tokens (background on .demo-browser) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:142 colour literal #c9d6d2 outside tokens (background on .demo-browser>span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:143 colour literal #fff outside tokens (color on .demo-browser small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:144 colour literal #fff outside tokens (background on .demo-website) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:145 colour literal #1d3639 outside tokens (color on .demo-website-nav) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:147 colour literal #647775 outside tokens (color on .demo-website-nav small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:149 colour literal #adc4bd outside tokens (background-color on .demo-photograph) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:155 colour literal #1b383c outside tokens (color on .demo-cover-copy strong) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:156 colour literal #fff outside tokens (color on .demo-site-button) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:157 colour literal #203538 outside tokens (border on .demo-phone) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:157 colour literal #fff outside tokens (background on .demo-phone) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:157 colour literal rgba(18,42,40,.2) outside tokens (box-shadow on .demo-phone) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:158 colour literal #2a3336 outside tokens (background on .demo-phone-camera) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:159 colour literal #c4d2ce outside tokens (background-image on .demo-phone-img) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:160 colour literal #d6e2dd outside tokens (background on .demo-phone-line) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:166 colour literal #fff outside tokens (background on .steps-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:168 colour literal #0c7c6e outside tokens (color on .step-card>span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:170 colour literal #50666a outside tokens (color on .step-card p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:172 colour literal #eff5f1 outside tokens (background on .maintenance-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:174 colour literal #fff outside tokens (background on .maintenance-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:174 colour literal #d6e5de outside tokens (border on .maintenance-card) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:178 colour literal #596c6c outside tokens (color on .maintenance-price span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:182 colour literal #fff outside tokens (background on .faq-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:184 colour literal #55696c outside tokens (color on .faq-layout>div:first-child>p…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:185 colour literal #dce6e1 outside tokens (border-bottom on .faq-list details) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:189 colour literal #0b7b6d outside tokens (color on .faq-list summary span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:191 colour literal #52676a outside tokens (color on .faq-list details p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:193 colour literal #eff5f2 outside tokens (background on .contact-section) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:195 colour literal #51676c outside tokens (color on .contact-copy>p:not(.eyebrow)…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:198 colour literal #e1eee8 outside tokens (background on .contact-info>div>span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:198 colour literal #0b7167 outside tokens (color on .contact-info>div>span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:200 colour literal #54696b outside tokens (color on .contact-info small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:202 colour literal #0b7768 outside tokens (color on .contact-social a) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:203 colour literal #fff outside tokens (background on .contact-panel) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:203 colour literal #d8e5de outside tokens (border on .contact-panel) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:203 colour literal rgba(25,60,46,.045) outside tokens (box-shadow on .contact-panel) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:205 colour literal #586b6b outside tokens (color on .contact-panel>p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:208 colour literal #93672e outside tokens (color on .form-grid label span,.form-c…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:209 colour literal #687b7a outside tokens (color on .form-grid label small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:211 colour literal #fff outside tokens (background on .form-grid input,.form-grid s…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:211 colour literal #213b40 outside tokens (color on .form-grid input,.form-grid s…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:211 colour literal #b7ccc1 outside tokens (border on .form-grid input,.form-grid s…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:212 colour literal #788789 outside tokens (color on .form-grid input::placeholder…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:215 colour literal #556b6e outside tokens (color on .form-consent) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:216 colour literal #08786d outside tokens (accent-color on .form-consent input) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:217 colour literal #067266 outside tokens (color on .form-consent a) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:219 colour literal #657575 outside tokens (color on .form-note) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:221 colour literal #fff0ed outside tokens (background on .form-feedback.error) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:221 colour literal #933a2d outside tokens (color on .form-feedback.error) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:221 colour literal #eaf6ec outside tokens (background on .form-feedback.success) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:221 colour literal #176044 outside tokens (color on .form-feedback.success) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:223 colour literal #153d39 outside tokens (background on .final-cta) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:223 colour literal #fff outside tokens (color on .final-cta) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:224 colour literal #d3b681 outside tokens (color on .final-cta .eyebrow) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:226 colour literal #d7e7e2 outside tokens (color on .final-cta p:not(.eyebrow)) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:228 colour literal #fff outside tokens (background on .site-footer) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:228 colour literal #dfe7e1 outside tokens (border-top on .site-footer) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:230 colour literal #526668 outside tokens (color on .footer-intro p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:232 colour literal #4d6264 outside tokens (color on .footer-grid>div:not(.footer-…) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:233 colour literal #05776b outside tokens (color on .footer-grid a:hover) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:234 colour literal #e4ece7 outside tokens (border-top on .footer-bottom) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:234 colour literal #6a7b7a outside tokens (color on .footer-bottom) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:236 colour literal #fff outside tokens (background on .demo-detail-hero) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:237 colour literal #66807a outside tokens (color on .demo-breadcrumb) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:238 colour literal #0a776a outside tokens (color on .demo-breadcrumb a) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:240 colour literal #957340 outside tokens (color on .demo-tag) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:240 colour literal #faf0de outside tokens (background on .demo-tag) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:242 colour literal #51676b outside tokens (color on .demo-detail-hero p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:243 colour literal #eff5f2 outside tokens (background on .demo-detail-content) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:246 colour literal #52686a outside tokens (color on .detail-content-grid p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:247 colour literal #665d4e outside tokens (color on .demo-detail-note) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:247 colour literal #fff4e4 outside tokens (background on .demo-detail-note) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:247 colour literal #e8d6bb outside tokens (border on .demo-detail-note) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:248 colour literal #fff outside tokens (background on .detail-services) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:251 colour literal #0b7a69 outside tokens (color on .detail-services>div>span) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:253 colour literal #e7f2ed outside tokens (background on .detail-mock-action) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:253 colour literal #0e7569 outside tokens (color on .detail-mock-action) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:254 colour literal #59756b outside tokens (color on .detail-mock-action small) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:255 colour literal #fff outside tokens (background on .legal-page) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:258 colour literal #4f6568 outside tokens (color on .legal-content p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:259 colour literal #096d63 outside tokens (color on .legal-content a:not(.btn)) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:260 colour literal #b48d52 outside tokens (border-left on .legal-warning) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:260 colour literal #fff7e9 outside tokens (background on .legal-warning) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:270 colour literal #fff outside tokens (background on .nav-links) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:270 colour literal rgba(8,42,36,.11) outside tokens (box-shadow on .nav-links) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:333 colour literal #edf5f2 outside tokens (background on .contact-summary) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:333 colour literal #dce8e3 outside tokens (border on .contact-summary) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:333 colour literal #142c32 outside tokens (color on .contact-summary) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:334 colour literal #506267 outside tokens (color on .contact-summary p) | fix: Lift the value into the token block
+FAIL 48 app/globals.css:334 colour literal #506267 outside tokens (color on .contact-summary small) | fix: Lift the value into the token block
+FAIL 54 app/aviso-de-privacidad/page.tsx:3 eyebrow "Información legal" before <h1> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/demostraciones/[slug]/page.tsx:23 eyebrow "DEMOSTRACIÓN DE DISEÑO · NO ES …" before <h1> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/demostraciones/[slug]/page.tsx:26 eyebrow "EJEMPLO DEL SECTOR" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/demostraciones/[slug]/page.tsx:29 eyebrow "DISEÑO PERSONALIZADO" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:39 eyebrow "DESARROLLO WEB PARA NEGOCIOS EN…" before <h1> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:54 eyebrow "UN SITIO QUE TRABAJE PARA TU NE…" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:57 eyebrow "PRESENCIA DIGITAL" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:58 eyebrow "PAQUETES CON PRECIOS CLAROS" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:64 eyebrow "EJEMPLOS DE DISEÑO" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:64 eyebrow "DEMOSTRACIÓN ·" before <h3> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:65 eyebrow "UN PROCESO SENCILLO" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:66 eyebrow "MANTENIMIENTO OPCIONAL" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:67 eyebrow "PREGUNTAS FRECUENTES" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:68 eyebrow "COTIZACIÓN SIN COMPROMISO" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/page.tsx:70 eyebrow "HAGAMOS ALGO BUENO PARA TU NEGO…" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 54 app/terminos-y-condiciones/page.tsx:3 eyebrow "Información comercial" before <h1> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+FAIL 58 http://localhost:3123/:1 [1440px] 259 words on one screen (from y=6050) | fix: One idea per screen: cut to about 80 words, make the section an object
+FAIL 58 http://localhost:3123/:1 [1440px] hero carries 4 text blocks before its actions | fix: Headline, one sentence, actions; delete the rest
+FAIL 58 http://localhost:3123/demostraciones/clinica-dental:1 [1440px] 122 words on one screen (from y=250) | fix: One idea per screen: cut to about 80 words, make the section an object
+FAIL 63 components/DemoPreview.tsx:8 middle-dot meta string "Servicios · Nosotros · Contacto" | fix: Line breaks, columns or hairlines; one dot in a byline at most
+FAIL 67 app/globals.css:10 .eyebrow: letter-spaced tracked 0.12em at 12px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 67 app/globals.css:64 .monitor-hero small: letter-spaced tracked 0.08em at 8px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 67 app/globals.css:107 .featured-ribbon: letter-spaced tracked 0.07em at 11px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 67 app/globals.css:130 .demo-disclaimer: letter-spaced tracked 0.06em at 10px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 67 app/globals.css:240 .demo-tag: letter-spaced tracked 0.11em at 10px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 67 app/page.tsx:36 "MXN + IVA" typed in capitals at 13px (<span class="price-suffix">) | fix: Sentence case in the body face; capitals survive only as a wordmark or as the display voice
+FAIL 67 app/page.tsx:39 "DESARROLLO WEB PARA NEGOCIOS EN…" typed in capitals at 15px tracked 0.12em (<p class="eyebrow">) | fix: Sentence case in the body face; capitals survive only as a wordmark or as the display voice
+FAIL 67 app/page.tsx:42 "MXN + IVA" typed in capitals at 11px tracked 0.08em (<small>) | fix: Sentence case in the body face; capitals survive only as a wordmark or as the display voice
+FAIL 67 app/page.tsx:59 "MÁS RECOMENDADO" typed in capitals at 13px tracked 0.07em (<div class="featured-ribbon">) | fix: Sentence case in the body face; capitals survive only as a wordmark or as the display voice
+FAIL 67 app/page.tsx:64 "DEMOSTRACIÓN ·" typed in capitals at 13px tracked 0.06em (<span class="demo-disclaimer">) | fix: Sentence case in the body face; capitals survive only as a wordmark or as the display voice
+REFLEX 24b app/globals.css:10 gap: 9px (off the 4px scale) on .eyebrow | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:10 margin: 0 0 19px (off the 4px scale) on .eyebrow | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:12 margin-bottom: 43px (off the 4px scale) on .section-heading | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:12 margin: 0 auto 43px (off the 4px scale) on .section-heading.center | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:17 padding: 13px 22px (off the 4px scale) on .btn | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:25 gap: 7px (off the 4px scale) on .text-link | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:27 padding: 12px 18px (off the 4px scale) on .skip | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:32 gap: 18px (off the 4px scale) on .nav-shell | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:40 padding: 10px 15px (off the 4px scale) on .header-cta | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:41 padding: 10px (off the 4px scale) on .nav-toggle | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:42 margin: 5px 0 (off the 4px scale) on .nav-toggle span | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:45 gap: 55px (off the 4px scale) on .hero-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:46 margin: 0 0 26px (off the 4px scale) on .hero h1 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:48 margin: 0 0 26px (off the 4px scale) on .hero-description | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:53 gap: 13px (off the 4px scale) on .hero-actions | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:55 padding: 28px 38px 38px 0 (off the 4px scale) on .hero-showcase | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:58 gap: 5px (off the 4px scale) on .browser-dots | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:59 padding: 17px 22px (off the 4px scale) on .monitor-content | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:60 gap: 10px (off the 4px scale) on .monitor-top | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:61 gap: 7px (off the 4px scale) on .monitor-logo | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:62 padding: 26px 0 (off the 4px scale) on .monitor-hero | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:63 gap: 11px (off the 4px scale) on .monitor-hero>div:first-child | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:67 padding: 9px 11px (off the 4px scale) on .monitor-hero b | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:72 padding-top: 11px (off the 4px scale) on .monitor-pill-row | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:73 padding: 6px 7px (off the 4px scale) on .monitor-pill-row span | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:74 padding: 20px 11px 11px (off the 4px scale) on .mock-phone | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:81 padding: 7px (off the 4px scale) on .mock-phone b | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:82 padding: 10px 12px (off the 4px scale) on .hero-chip | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:85 gap: 15px (off the 4px scale) on .trust-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:90 gap: 17px (off the 4px scale) on .problem-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:91 padding: 26px 21px (off the 4px scale) on .problem-card | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:93 margin: 23px 0 12px (off the 4px scale) on .problem-card h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:97 margin: 0 0 22px (off the 4px scale) on .benefit-layout>div:first-child>p:not(.eyebrow) | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:98 gap: 13px (off the 4px scale) on .benefits-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:99 padding: 18px (off the 4px scale) on .benefit | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:104 gap: 19px (off the 4px scale) on .price-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:105 padding: 33px 26px 27px (off the 4px scale) on .price-card | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:106 padding-top: 33px (off the 4px scale) on .price-card.featured | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:107 padding: 9px 14px (off the 4px scale) on .featured-ribbon | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:108 margin: 0 0 9px (off the 4px scale) on .price-card h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:110 margin-top: 21px (off the 4px scale) on .price-amount | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:112 margin-top: 3px (off the 4px scale) on .price-suffix | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:113 padding: 9px 12px (off the 4px scale) on .price-time | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:113 margin: 18px 0 21px (off the 4px scale) on .price-time | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:115 gap: 10px (off the 4px scale) on .price-card li,.maintenance-card li | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:119 margin-top: 65px (off the 4px scale) on .extra-services | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:119 padding-top: 35px (off the 4px scale) on .extra-services | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:119 gap: 65px (off the 4px scale) on .extra-services | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:122 gap: 0 23px (off the 4px scale) on .extras-list | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:123 gap: 15px (off the 4px scale) on .extras-list div | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:123 padding: 11px 0 (off the 4px scale) on .extras-list div | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:129 padding: 22px (off the 4px scale) on .demo-card-body | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:131 margin: 11px 0 8px (off the 4px scale) on .demo-card h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:133 gap: 13px (off the 4px scale) on .demo-actions | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:134 padding: 9px 12px (off the 4px scale) on .demo-actions .btn | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:136 padding: 17px 22px 24px (off the 4px scale) on .demo-preview | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:140 padding: 15px 20px 18px (off the 4px scale) on .demo-card .demo-preview | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:141 padding: 9px (off the 4px scale) on .demo-browser | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:145 gap: 6px (off the 4px scale) on .demo-website-nav | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:145 padding: 0 10px (off the 4px scale) on .demo-website-nav | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:153 padding: 17px 11px (off the 4px scale) on .demo-cover-copy | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:156 padding: 7px 9px (off the 4px scale) on .demo-site-button | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:157 gap: 5px (off the 4px scale) on .demo-phone | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:166 gap: 19px (off the 4px scale) on .steps-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:167 padding: 25px (off the 4px scale) on .step-card | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:169 margin: 15px 0 9px (off the 4px scale) on .step-card h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:173 gap: 18px (off the 4px scale) on .maintenance-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:174 padding: 30px (off the 4px scale) on .maintenance-card | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:175 margin: 0 0 13px (off the 4px scale) on .maintenance-card h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:176 margin-bottom: 21px (off the 4px scale) on .maintenance-price | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:187 gap: 15px (off the 4px scale) on .faq-list summary | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:197 gap: 15px (off the 4px scale) on .contact-info>div | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:199 margin-bottom: 3px (off the 4px scale) on .contact-info strong | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:203 padding: 34px (off the 4px scale) on .contact-panel | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:206 gap: 17px (off the 4px scale) on .form-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:211 padding: 12px 13px (off the 4px scale) on .form-grid input,.form-grid select,.form-grid textarea | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:215 gap: 11px (off the 4px scale) on .form-consent | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:216 margin-top: 3px (off the 4px scale) on .form-consent input | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:219 margin-top: 14px (off the 4px scale) on .form-note | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:220 padding: 14px (off the 4px scale) on .form-feedback | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:220 margin-top: 13px (off the 4px scale) on .form-feedback | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:225 margin: 0 auto 18px (off the 4px scale) on .final-cta h2 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:226 margin: 0 auto 26px (off the 4px scale) on .final-cta p:not(.eyebrow) | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:228 padding: 65px 0 23px (off the 4px scale) on .site-footer | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:229 gap: 55px (off the 4px scale) on .footer-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:230 margin-top: 18px (off the 4px scale) on .footer-intro p | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:231 margin: 0 0 18px (off the 4px scale) on .footer-grid h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:232 margin: 10px 0 (off the 4px scale) on .footer-grid>div:not(.footer-intro) a | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:234 margin-top: 45px (off the 4px scale) on .footer-bottom | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:234 padding-top: 21px (off the 4px scale) on .footer-bottom | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:237 margin-bottom: 38px (off the 4px scale) on .demo-breadcrumb | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:239 gap: 50px (off the 4px scale) on .demo-detail-hero-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:240 padding: 9px 11px (off the 4px scale) on .demo-tag | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:241 margin: 22px 0 (off the 4px scale) on .demo-detail-hero h1 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:244 gap: 75px (off the 4px scale) on .detail-content-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:247 margin-top: 23px (off the 4px scale) on .demo-detail-note | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:249 margin: 0 0 19px (off the 4px scale) on .detail-services h3 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:250 gap: 17px (off the 4px scale) on .detail-services>div:not(.detail-mock-action) | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:253 padding: 15px (off the 4px scale) on .detail-mock-action | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:255 padding: 70px 0 90px (off the 4px scale) on .legal-content | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:257 margin: 25px 0 10px (off the 4px scale) on .legal-content h2 | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:258 margin: 17px 0 (off the 4px scale) on .legal-content p | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:260 padding: 15px (off the 4px scale) on .legal-warning | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:262 gap: 11px (off the 4px scale) on .nav-links | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:263 gap: 25px (off the 4px scale) on .hero-grid | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:270 gap: 15px (off the 4px scale) on .nav-links | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:272 padding: 7px (off the 4px scale) on .nav-links a | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:274 gap: 34px (off the 4px scale) on .hero-grid,.benefit-layout,.faq-layout,.contact-grid,.demo-detail-hero-grid,.detail-co… | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:292 padding-top: 58px (off the 4px scale) on .hero | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:301 padding: 13px 0 (off the 4px scale) on .monitor-hero | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:301 gap: 6px (off the 4px scale) on .monitor-hero | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:302 padding: 10px (off the 4px scale) on .monitor-content | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:304 padding: 12px 6px 5px (off the 4px scale) on .mock-phone | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:311 padding: 22px (off the 4px scale) on .problem-card | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:312 padding: 27px 23px (off the 4px scale) on .price-card | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:318 padding: 22px (off the 4px scale) on .contact-panel | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:331 margin-top: 18px (off the 4px scale) on .hero-copy .direct-contact | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:332 margin-right: 5px (off the 4px scale) on .price-from | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:333 margin: 18px 0 (off the 4px scale) on .contact-summary | fix: Use the 4px spacing scale
+REFLEX 24b app/globals.css:335 margin-top: 14px (off the 4px scale) on .quote-form .text-link | fix: Use the 4px spacing scale
+REFLEX 26b app/aviso-de-privacidad/page.tsx:1 no :active styling anywhere | fix: All eight states; guard: not a form control, no aria-disabled anywhere
+REFLEX 38iii app/globals.css:15 accented word inside a heading (.section-heading h2 span) | fix: Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero
+REFLEX 38iii app/globals.css:47 accented word inside a heading (.hero h1 span) | fix: Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero
+REFLEX 39b http://localhost:3123/:1 [1440px] control height outside 44 to 52px: a.btn 39px, a.btn 39px, a.btn 39px | fix: Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target
+REFLEX 44c http://localhost:3123/demostraciones/clinica-dental:1 [1440px] hero ends at 715px of a 900px screen | fix: Fill the first screen with the visual or the headline, not with copy
+REFLEX 47b app/globals.css:75 re-drawn chrome selector .mock-notch | fix: Use a real screenshot in a figure
+REFLEX 47b app/page.tsx:50 re-drawn chrome class "notch" (class="mock-notch") | fix: Use a real screenshot in a figure
+REFLEX 49b http://localhost:3123/:1 [320px] link "Términos y condiciones" wraps to 2 lines (a) | fix: Shorten the label or set nowrap
+REFLEX 49b http://localhost:3123/demostraciones/clinica-dental:1 [320px] link "Términos y condiciones" wraps to 2 lines (a) | fix: Shorten the label or set nowrap
+REFLEX 75 http://localhost:3123/:1 [1440px] text that strains the eye: span at 10px, span.monitor-logo at 9px, span at 9px, small at 8px | fix: Running text 12px or more (16px for body), functional text 11px or more, multi-line prose leaded 1.3 or more
+REFLEX 75 http://localhost:3123/demostraciones/clinica-dental:1 [1440px] text that strains the eye: span.demo-tag at 10px, small at 8px, strong at 9px, small at 6px | fix: Running text 12px or more (16px for body), functional text 11px or more, multi-line prose leaded 1.3 or more
+REFLEX 77 http://localhost:3123/:1 [1440px] 1 thin section: section.trust-strip (84% wide, no mass) | fix: Widen the body to ten of twelve columns and give it mass: a visual 300px tall or more, a set of three across, rows, or a statement (layout.md § 4 and § 5)
+REFLEX 77 http://localhost:3123/demostraciones/clinica-dental:1 [1440px] 1 thin section: "¿Quieres algo así para tu ne" (60% wide) | fix: Widen the body to ten of twelve columns and give it mass: a visual 300px tall or more, a set of three across, rows, or a statement (layout.md § 4 and § 5)
+REFLEX 79 http://localhost:3123/demostraciones/clinica-dental:1 [1440px] 184px of nothing between the hero's last content (y 623) and the next section | fix: Centre the content in the screen and grow the visual or the head (layout.md § 6); never fill it with copy
+WARN 3 app/globals.css:49 side stripe border-left: 4px solid #c5a16e on .hero-price | fix: Hairline all round, none, or an accent square
+WARN 3 app/globals.css:260 side stripe border-left: 3px solid #b48d52 on .legal-warning | fix: Hairline all round, none, or an accent square
+WARN 40 app/globals.css:57 4.22:1 < 4.5:1 on .monitor-bar | fix: Raise the contrast to threshold
+WARN 40 app/globals.css:240 3.87:1 < 4.5:1 on .demo-tag | fix: Raise the contrast to threshold
+WARN 40 http://localhost:3123/:1 [1280px] contrast drops to 4.17:1 over the gradient behind p.eyebrow "DESARROLLO WEB PARA NEGO" | fix: Check the text where the gradient is darkest or lightest; give the label its own ground
+WARN 58 app/page.tsx:40 h1 runs 8 words ("Convierte las visitas en oportunidades …") | fix: Seven words or fewer, 50 characters or fewer
+WARN 58 app/page.tsx:41 hero paragraph runs 23 words | fix: One sentence, twelve words or fewer
+WARN 59 http://localhost:3123/:1 [1440px] 12 sections | fix: Six to nine sections a page, hero and footer included; merge or cut
+WARN 77 http://localhost:3123/demostraciones/clinica-dental:1 [1440px] 4 sections, hero and footer included | fix: A landing strip, not a page: six to nine sections, five on a thin prompt (layout.md § 3)
+WARN F3 app/globals.css:14 no text-wrap: balance on any display head (15 head rule(s), e.g. .section-heading h2,.benefit-la…) | fix: Add text-wrap: balance to h1/h2-level heads
+WARN F6 app/globals.css:51 numeric selector .hero-price strong at display size without tabular figures | fix: Add font-variant-numeric: tabular-nums
+WARN F6 app/globals.css:108 numeric selector .price-card h3 at display size without tabular figures | fix: Add font-variant-numeric: tabular-nums
+WARN F6 app/globals.css:110 numeric selector .price-amount at display size without tabular figures | fix: Add font-variant-numeric: tabular-nums
+WARN F6 app/globals.css:177 numeric selector .maintenance-price strong at display size without tabular figures | fix: Add font-variant-numeric: tabular-nums
+WARN F15 app/globals.css:1 5 different column gaps across multi-column sections (80px, 65px, 72px, 55px, 75px) | fix: One column gap for every multi-column section
+WARN F19 http://localhost:3123/:1 [1440px] 4 font weights in running use (400, 700, 800, 900) | fix: Three weights at most, display and body together, picked as extremes
+WARN F19 http://localhost:3123/demostraciones/clinica-dental:1 [1440px] 4 font weights in running use (400, 500, 700, 800) | fix: Three weights at most, display and body together, picked as extremes
+WARN F20 http://localhost:3123/:1 [1440px] div.extras-list leaves one item alone on its last row (2 + 2 + 2 + 1) | fix: Change the count or the columns so the last row is not an orphan
+WARN F24 app/globals.css:82 a hairline border under a wide soft shadow on .hero-chip | fix: Commit to one: a defined edge, or elevation by shadow
+WARN F26 http://localhost:3123/:1 [375px] h3 "Tus clientes no encuentran tus s" ends on a stub; h3 "Cuesta mostrar productos o traba" ends on a stub; h2 … | fix: text-wrap: balance on heads and pretty on body copy, or rewrite the line; a <br> goes only between phrases and is checked at 375
+WARN F26 http://localhost:3123/:1 [1280px] h3 "Depender solo de redes sociales" ends on a stub; h2 "Imagina cómo puede verse tu nego" ends on a stub; h2 … | fix: text-wrap: balance on heads and pretty on body copy, or rewrite the line; a <br> goes only between phrases and is checked at 375
+WARN F26 http://localhost:3123/demostraciones/clinica-dental:1 [1280px] h2 "Una web pensada para este tipo d" ends on a stub | fix: text-wrap: balance on heads and pretty on body copy, or rewrite the line; a <br> goes only between phrases and is checked at 375

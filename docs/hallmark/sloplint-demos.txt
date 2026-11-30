@@ -1,0 +1,13 @@
+render tier: 30 screenshots in /Users/fernando/Developer/naatia-web/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+http://localhost:3123/demostraciones/constructora
+  WAIVED 59 :1 [1440px] smallest gap between sections is 96px (gaps: 96, 218, 194, 636)
+http://localhost:3123/demostraciones/restaurante
+  WAIVED 59 :1 [1440px] smallest gap between sections is 96px (gaps: 96, 121, 96, 636)
+app/demostraciones/demos.css
+  ANSWERED F7 :99 same container recipe on 6 selectors (.demo .dd-btn, .demo .db-btn, .demo .dl-btn, .d…...)
+  DISMISSED 25 :153 measure 26ch on .db-statement p (45-75ch range)
+http://localhost:3123/demostraciones/inmobiliaria
+  DISMISSED 77 :1 [1440px] 4 sections, hero and footer included
+http://localhost:3123/demostraciones/taller-automotriz
+  DISMISSED 77 :1 [1440px] 4 sections, hero and footer included
+sloplint: 0 FAIL, 0 WARN, 2 WAIVED, 1 ANSWERED, 3 DISMISSED across 11 file(s) and 6 URL(s).
