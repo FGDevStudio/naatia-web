@@ -1,22 +1,23 @@
 render tier: 10 screenshots in /Users/fernando/Developer/naatia-web/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+http://localhost:3123/
+  WARN F25 :1 [375px] 377 words shown at 1440 are hidden on a phone (first: "Para pequeños negocios que necesitan") | fix: If it matters, make it work on a phone; if it does not, cut it everywhere
+  WAIVED 71 :1 [1440px] heads nearer what precedes them than what they head: h3 "¿Cuánto cuesta el " 0px over, 25px under; h3 "¿Necesi…
+  NOTE 58 :1 [1440px] 433 words on one screen (from y=4600) | fix: One idea per screen: cut to about 80 words, make the section an object
+  NOTE 58 :1 [1440px] hero carries 4 text blocks before its actions | fix: Headline, one sentence, actions; delete the rest
 .hallmark/before.json
   WARN kept :1 headings gone or reworded since the before record: tu negocio tiene mucho que ofrecer. ayudemos a …, tus clientes no encuentran tus servicios, depender solo de redes sociales, tu página actual se ve anticuada, cuesta mostrar productos o trabajos, más fácil de encontrar, conocer y contactar., elige cómo quieres comenzar., ¿necesitas agregar algo? and 22 more | fix: Restore it, or record it in the stamp: /* Hallmark · reworded "<old>" to "<new>" · <the gate that named it> */ or dropped <item> · <the reason>
   WARN kept :1 figures gone or reworded since the before record: $2,990, $1,990
   WARN kept :1 images gone or reworded since the before record: image
-http://localhost:3123/
-  WAIVED 71 :1 [1440px] heads nearer what precedes them than what they head: h3 "¿Cuánto cuesta el " 0px over, 25px under; h3 "¿Necesi…
-  NOTE 58 :1 [1440px] 438 words on one screen (from y=4600) | fix: One idea per screen: cut to about 80 words, make the section an object
-  NOTE 58 :1 [1440px] hero carries 4 text blocks before its actions | fix: Headline, one sentence, actions; delete the rest
 app/globals.css
-  ANSWERED F4 :133 2 filled primary-button recipes: .btn-primary + .band-cantera .btn-primary
+  ANSWERED F4 :133 3 filled primary-button recipes: .btn-primary + .band-cantera .btn-primary + .plan-t…
   DISMISSED 25 :257 measure 36ch on .footer-brand p (45-75ch range)
 app/demostraciones/demos.css
   ANSWERED F7 :99 same container recipe on 6 selectors (.demo .dd-btn, .demo .db-btn, .demo .dl-btn, .d…...)
   DISMISSED 25 :153 measure 26ch on .db-statement p (45-75ch range)
 components/DemoIndex.tsx
-  DISMISSED 28a :17 lazy-loaded first image (likely LCP)
+  DISMISSED 28a :18 lazy-loaded first image (likely LCP)
 components/Footer.tsx
   DISMISSED 28a :12 lazy-loaded first image (likely LCP)
-sloplint: 0 FAIL, 3 WARN, 1 WAIVED, 2 ANSWERED, 4 DISMISSED, 2 NOTE across 26 file(s) and 2 URL(s).
+sloplint: 0 FAIL, 4 WARN, 1 WAIVED, 2 ANSWERED, 4 DISMISSED, 2 NOTE across 28 file(s) and 2 URL(s).
 kept: links 19/39 (20 dropped on record), fields 1/1, handlers 0/4 (4 dropped on record), headings 5/36 (1 dropped on record), figures 13/17 (2 dropped on record); before 283 FAIL, 134 REFLEX, now 0 FAIL, 0 REFLEX
 compare: .hallmark/compare.html shows before and after side by side

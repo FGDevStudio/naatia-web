@@ -6,7 +6,8 @@ import { demos } from "@/lib/site";
 // Índice de demostraciones adaptado del componente "Project Index" (ssychui, 21st.dev):
 // filas tipográficas y la vista previa como recompensa al pasar o enfocar.
 // Cambios: sin framer-motion (CSS de opacidad), vista previa fija con capturas reales
-// de escritorio y celular, y en pantallas chicas cada fila muestra su captura.
+// de escritorio y celular. En celular las filas se vuelven un carrusel deslizable
+// con la captura móvil de cada demo.
 export default function DemoIndex() {
   const [active, setActive] = useState(0);
   return (
@@ -21,7 +22,10 @@ export default function DemoIndex() {
             </Link>
             <p className="demo-row-blurb">{d.blurb}</p>
             <figure className="demo-row-shot">
-              <img src={`/capturas/${d.slug}-escritorio.webp`} alt={`Captura de la demostración para ${d.sector.toLowerCase()} en escritorio`} width={1200} height={750} loading="lazy" decoding="async" />
+              <picture>
+                <source media="(max-width: 60rem)" srcSet={`/capturas/${d.slug}-movil.webp`} width={390} height={844} />
+                <img src={`/capturas/${d.slug}-escritorio.webp`} alt={`Captura de la demostración para ${d.sector.toLowerCase()}`} width={1200} height={750} loading="lazy" decoding="async" />
+              </picture>
             </figure>
             <p className="demo-row-actions">
               <Link href={`/demostraciones/${d.slug}`}>Abrir la demostración</Link>
