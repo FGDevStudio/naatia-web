@@ -1,71 +1,219 @@
-import type {Metadata} from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
-import {Suspense} from "react";
-import Image from "next/image";
-import {packages,maintenance,demos,extras,SITE_URL,INSTAGRAM,HAS_WHATSAPP,contactUrl} from "@/lib/site";
-import DemoPreview from "@/components/DemoPreview";
+import { Suspense } from "react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import QuoteForm from "@/components/QuoteForm";
-export const metadata:Metadata={alternates:{canonical:SITE_URL+"/"}};
-const faqs=[
- ["¿Cuánto cuesta una página web?","Naatia Esencial cuesta $2,990 + IVA y Naatia Profesional $5,990 + IVA. También ofrecemos una tienda en línea desde $12,990 + IVA. Los proyectos fuera del alcance de estos paquetes se cotizan por separado."],
- ["¿Cuánto tiempo tarda el desarrollo?","Esencial: 3 a 5 días hábiles. Profesional: 5 a 8 días hábiles. E-commerce: 10 a 20 días hábiles. Los plazos comienzan cuando recibimos el anticipo y toda la información necesaria."],
- ["¿Necesito conocimientos técnicos?","No. Te explicamos las decisiones de manera sencilla, revisamos contigo el contenido y acordamos los pasos antes de comenzar."],
- ["¿Cómo se realiza el pago?","Se paga el 60% de anticipo para comenzar. El 40% restante se liquida después de aprobar el proyecto y antes de publicarlo."],
- ["¿La página funciona en celulares?","Sí. Los tres paquetes incluyen diseño adaptable a teléfonos, tabletas y computadoras."],
- ["¿Puedo solicitar modificaciones?","Sí. Esencial incluye una ronda; Profesional y E-commerce incluyen dos rondas. Los cambios extra se cotizan antes de realizarlos."],
- ["¿El dominio está incluido?","Esencial y Profesional incluyen un dominio estándar durante 12 meses. Los dominios premium y las renovaciones se cotizan por separado."],
- ["¿El alojamiento está incluido?","Esencial y Profesional incluyen alojamiento básico durante 12 meses. En tiendas, el alojamiento y las plataformas se cotizan según el proyecto."],
- ["¿Puedo contratar mantenimiento?","Sí. Es opcional. Care cuesta $399 al mes y Plus $799 al mes, más IVA. Cada plan establece sus límites de soporte y modificaciones."],
- ["¿Puedo solicitar funcionalidades adicionales?","Sí. Sistemas a medida y otras integraciones se cotizan de forma independiente."],
- ["¿Puedo contratar desde cualquier parte de México?","Sí. Atendemos negocios de CDMX, Estado de México y otras regiones mediante reuniones y comunicación en línea."]
+import DemoIndex from "@/components/DemoIndex";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
+import { packages, comparison, maintenance, maintenanceTerms, extras, faqs, processStages, mxn, withIva, LOWEST_PRICE, DOMAIN_REFERENCE, SITE_URL, type PhotoKey } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: { canonical: SITE_URL + "/" } };
+
+// Fotografías que aparecen dentro de las capturas de demostraciones mostradas en esta página.
+const credits: PhotoKey[] = ["workersMexico", "formwork", "stethoscope", "corridor", "calculator", "office", "townhouse", "bedroom", "workbench", "tools", "chillies", "dough", "diningRoom"];
+
+const benefits: [string, string][] = [
+  ["Confianza al primer vistazo", "Un sitio con tu nombre dice que el negocio es serio y está activo."],
+  ["Tus servicios, explicados una vez", "Lo que haces, para quién y dónde, disponible a cualquier hora."],
+  ["Pedir cotización, en un toque", "Botones de WhatsApp donde el cliente decide escribirte."],
+  ["Una dirección propia", "Tus redes llevan a tu página; tu página no depende de un algoritmo."],
+  ["Todo en un mismo lugar", "Ubicación, horarios, fotos y contacto, bien presentados."]
 ];
-const issues=[
- ["Tus clientes no encuentran tus servicios","Ten la información importante organizada en un mismo lugar."],
- ["Depender solo de redes sociales","Tu sitio puede complementar tus redes con una dirección propia."],
- ["Tu página actual se ve anticuada","Presenta tu negocio con una web clara y adaptable a celulares."],
- ["Cuesta mostrar productos o trabajos","Organiza tus servicios, fotografías y formas de contacto."]
-];
-const steps=[
- ["01","Nos cuentas sobre tu negocio","Platicamos de tus servicios, tus clientes y lo que necesitas."],
- ["02","Elegimos el paquete adecuado","Definimos qué incluye tu proyecto y te enviamos la propuesta."],
- ["03","Realizas el anticipo del 60%","Con tu anticipo y contenido completo comenzamos el desarrollo."],
- ["04","Diseñamos y desarrollamos","Creamos la página conforme al alcance y plazo acordados."],
- ["05","Revisas y apruebas","Recibes la vista previa y realizamos los ajustes incluidos."],
- ["06","Liquidas el 40% y publicamos","Con tu aprobación y el pago restante dejamos el sitio en línea."]
-];
-function Price({value}:{value:number}){return <><span className="price-currency">$</span>{value.toLocaleString("es-MX")}<span className="price-suffix">MXN + IVA</span></>}
-export default function Home(){return <main id="contenido">
- <section className="hero section-space"><div className="shell hero-grid"><div className="hero-copy">
- <p className="eyebrow"><span className="eyebrow-dot"/> DESARROLLO WEB PARA NEGOCIOS EN MÉXICO</p>
- <h1>Convierte las visitas en <span>oportunidades para tu negocio.</span></h1>
- <p className="hero-description">Diseñamos páginas web que presentan tus servicios con claridad, transmiten confianza y facilitan que tus próximos clientes te contacten. Atención en todo México.</p>
- <div className="hero-price"><span>Tu página web desde</span><strong>$2,990 <small>MXN + IVA</small></strong></div>
- <div className="hero-actions"><Link href="/#cotizar" className="btn btn-primary">Cotizar mi página web <span>↗</span></Link><Link href="/#demostraciones" className="btn btn-outline">Ver diseños <span>↗</span></Link></div>
- <a className="direct-contact" href={contactUrl("Hola Naatia, me interesa una página web para mi negocio.")} target="_blank" rel="noopener noreferrer">{HAS_WHATSAPP?"Escribir directamente por WhatsApp":"Escribir directamente por Instagram"} ↗</a><p className="hero-note">Dominio y hosting básico 1 año en planes Esencial y Profesional · Entrega desde 3 días hábiles*</p></div>
- <div className="hero-showcase" aria-label="Ejemplo visual de diseño web adaptable"><div className="main-monitor">
- <div className="monitor-bar"><span className="browser-dots"><i/><i/><i/></span><span>Tu negocio en internet</span></div>
- <div className="monitor-content"><div className="monitor-top"><span className="monitor-logo"><Image src="/logo-naatia.png" alt="" width={24} height={24}/> DISEÑO WEB</span><span>Inicio &nbsp; Servicios &nbsp; Contacto</span></div>
- <div className="monitor-hero"><div><small>UNA PRESENCIA QUE GENERA CONFIANZA</small><strong>Haz que te encuentren. Haz que te elijan.</strong><span>Tu negocio, tus servicios y tu contacto en un solo lugar.</span><b>Conoce nuestros servicios →</b></div><div className="monitor-abstract"><i></i><i></i><i></i></div></div>
- <div className="monitor-pill-row"><span>Diseño profesional</span><span>Tu identidad</span><span>Contacto fácil</span></div></div></div>
- <div className="mock-phone"><div className="mock-notch"/><div className="phone-mini-logo"><Image src="/logo-naatia.png" alt="" width={23} height={23}/></div><div className="mock-phone-art"><i></i></div><strong>Tu web, también en celular.</strong><span>Clara, moderna y fácil de navegar.</span><b>Contactar ↗</b></div>
- <div className="hero-chip"><span>✓</span> Adaptable a cualquier pantalla</div>
- </div></div></section>
- <section className="trust-strip"><div className="shell trust-grid"><span>Diseño adaptado a tu negocio</span><span>Precios y entregables claros</span><span>Acompañamiento de principio a fin</span></div></section>
- <section id="servicios" className="section-space problem-section"><div className="shell"><div className="section-heading center"><p className="eyebrow">UN SITIO QUE TRABAJE PARA TU NEGOCIO</p><h2>Tu negocio tiene mucho que ofrecer. <span>Ayudemos a que se note.</span></h2><p>No necesitas entender de tecnología para tener una página web útil y profesional.</p></div>
- <div className="problem-grid">{issues.map(([title,body],i)=><article key={title} className="problem-card"><span className="problem-num">0{i+1}</span><h3>{title}</h3><p>{body}</p></article>)}</div>
- </div></section>
- <section className="section-space benefits-section"><div className="shell benefit-layout"><div><p className="eyebrow">PRESENCIA DIGITAL</p><h2>Más fácil de encontrar, conocer y contactar.</h2><p>Una página web no promete ventas por sí sola. Sí puede ayudarte a presentar mejor tu negocio y simplificar el contacto con tus clientes.</p><Link href="/#cotizar" className="text-link">Quiero una página para mi negocio ↗</Link></div><div className="benefits-grid">{["Información disponible las 24 horas","Imagen profesional","Compatible con celulares","Servicios y productos organizados","Botón para hablar por WhatsApp","Preparada para buscadores"].map((s,i)=><div key={s} className="benefit"><span className="benefit-icon">{["◷","✧","▣","☰","↗","⌕"][i]}</span><strong>{s}</strong></div>)}</div></div></section>
- <section id="precios" className="section-space pricing-section"><div className="shell"><div className="section-heading center"><p className="eyebrow">PAQUETES CON PRECIOS CLAROS</p><h2>Elige cómo quieres comenzar.</h2><p>Tres opciones con alcance definido. Sin funciones sorpresa ni precios escondidos.</p></div>
- <div className="price-grid">{packages.map(p=><article key={p.id} className={`price-card ${"featured" in p&&p.featured?"featured":""}`}>{"featured" in p&&p.featured&&<div className="featured-ribbon">MÁS RECOMENDADO</div>}<div className="price-card-top"><h3>{p.name}</h3><p>{p.description}</p><div className="price-amount">{p.id==="catalog"&&<small className="price-from">Desde </small>}<Price value={p.price}/></div><p className="price-time">Total con IVA: ${(p.price*1.16).toLocaleString("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2})}{p.id==="catalog"?" desde":""} · {p.time}</p></div>
- <ul>{p.features.map(f=><li key={f}><span aria-hidden="true">✓</span>{f}</li>)}</ul><Link className={`btn ${"featured" in p&&p.featured?"btn-primary":"btn-outline"} price-action`} href={`/?paquete=${p.id}#cotizar`}>Solicitar {p.name.replace("Naatia ","")} <span>↗</span></Link></article>)}</div>
- <p className="price-disclaimer">* Los plazos comienzan después del anticipo del 60% y de recibir toda la información del cliente. Los precios están en MXN más IVA. Esencial y Profesional incluyen dominio estándar y alojamiento básico por 12 meses. Renovaciones, dominios premium, funciones extra, plataformas, comisiones de pago y alojamiento de tiendas se cotizan por separado.</p>
- <div className="extra-services"><div><h3>¿Necesitas agregar algo?</h3><p>Servicios adicionales que puedes contratar con tu paquete.</p></div><div className="extras-list">{extras.map(([name,price])=><div key={name}><span>{name}</span><strong>{price}</strong></div>)}</div></div>
- </div></section>
- <section id="demostraciones" className="section-space demos-section"><div className="shell"><div className="section-heading center"><p className="eyebrow">EJEMPLOS DE DISEÑO</p><h2>Imagina cómo puede verse tu negocio.</h2><p>Explora tres ejemplos creados para mostrar posibilidades de diseño. <strong>Son demostraciones, no clientes reales.</strong></p></div><div className="demo-grid">{demos.map(d=><article key={d.slug} className="demo-card"><DemoPreview demo={d} compact/><div className="demo-card-body"><span className="demo-disclaimer">DEMOSTRACIÓN · {d.type.toUpperCase()}</span><h3>{d.name}</h3><p>{d.description}</p><div className="demo-actions"><Link href={`/demostraciones/${d.slug}`} className="btn btn-outline">Ver demostración</Link><Link href={`/?paquete=business&ejemplo=${d.slug}#cotizar`} className="text-link">Quiero una similar ↗</Link></div></div></article>)}</div></div></section>
- <section id="proceso" className="section-space steps-section"><div className="shell"><div className="section-heading center"><p className="eyebrow">UN PROCESO SENCILLO</p><h2>Así creamos tu página web.</h2><p>Desde la primera conversación hasta la publicación, sabes qué viene después.</p></div><div className="steps-grid">{steps.map(([num,title,body])=><article key={num} className="step-card"><span>{num}</span><h3>{title}</h3><p>{body}</p></article>)}</div></div></section>
- <section id="mantenimiento" className="section-space maintenance-section"><div className="shell"><div className="section-heading center"><p className="eyebrow">MANTENIMIENTO OPCIONAL</p><h2>Tu página puede seguir en buenas manos.</h2><p>Elige soporte mensual cuando lo necesites, con límites claros.</p></div><div className="maintenance-grid">{maintenance.map(m=><article key={m.id} className="maintenance-card"><h3>{m.name}</h3><div className="maintenance-price"><strong>${m.price}</strong><span>MXN + IVA / mes</span></div><ul>{m.features.map(f=><li key={f}><span>✓</span>{f}</li>)}</ul><Link href={`/?paquete=other&plan=${m.id}#cotizar`} className="text-link">Consultar este plan ↗</Link></article>)}</div><p className="price-disclaimer">Los planes no incluyen modificaciones ilimitadas. No se cobra alojamiento dos veces cuando ya está cubierto por tu plan. Dominios, licencias y consumos extraordinarios se cotizan por separado. Las horas mensuales no son acumulables, salvo acuerdo escrito.</p></div></section>
- <section id="preguntas" className="section-space faq-section"><div className="shell faq-layout"><div><p className="eyebrow">PREGUNTAS FRECUENTES</p><h2>Respuestas claras antes de contratar.</h2><p>Queremos que sepas qué incluye tu página y cómo trabajamos.</p></div><div className="faq-list">{faqs.map(([q,a])=><details key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div></div></section>
- <section id="cotizar" className="section-space contact-section"><div className="shell contact-grid"><div className="contact-copy"><p className="eyebrow">COTIZACIÓN SIN COMPROMISO</p><h2>Cuéntanos sobre tu negocio.</h2><p>Elige el paquete que te interesa y abre una conversación directa. Te ayudamos a elegir sin compromiso.</p><div className="contact-info"><div><span>01</span><p><strong>Nos compartes tu idea</strong><small>Cuéntanos qué vendes y qué necesitas.</small></p></div><div><span>02</span><p><strong>Revisamos tus necesidades</strong><small>Te explicamos el alcance y el precio.</small></p></div><div><span>03</span><p><strong>Decides sin presión</strong><small>Cotizar no significa contratar.</small></p></div></div><p className="contact-social">También puedes escribirnos por <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer">Instagram @naatiamx ↗</a></p></div>
- <div className="contact-panel"><h3>Solicita una cotización</h3><p>Selecciona tu servicio. No necesitas crear una cuenta ni pagar para cotizar.</p><Suspense fallback={<p>Cargando opciones de contacto…</p>}><QuoteForm/></Suspense></div></div></section>
- <section className="final-cta"><div className="shell"><p className="eyebrow">HAGAMOS ALGO BUENO PARA TU NEGOCIO</p><h2>El siguiente paso de tu negocio comienza aquí.</h2><p>Una presencia digital profesional empieza con una conversación sencilla.</p><Link href="/#cotizar" className="btn btn-light">Solicitar cotización ↗</Link></div></section>
- </main>;}
+
+export default function Home() {
+  return (
+    <>
+      <Header />
+      <main id="contenido">
+        <section className="hero" aria-labelledby="hero-title">
+          <div className="container hero-grid">
+            <div className="hero-text">
+              <p className="hero-figure num" aria-label={`Desde ${mxn(LOWEST_PRICE)} pesos más IVA`}>
+                <span className="hero-figure-from">desde</span>{mxn(LOWEST_PRICE)}
+              </p>
+              <p className="hero-figure-unit">MXN más IVA, pago único. Atendemos a negocios de todo México.</p>
+              <h1 id="hero-title">Tu negocio merece una web extraordinaria.</h1>
+              <p className="lead">Páginas profesionales que transmiten confianza y facilitan que nuevos clientes te contacten.</p>
+              <div className="actions">
+                <Link className="btn btn-primary btn-large" href="/#cotizar">Cotizar mi página</Link>
+                <Link className="btn btn-secondary btn-large" href="/#demostraciones">Ver proyectos</Link>
+              </div>
+            </div>
+            <figure className="hero-visual">
+              <div className="hero-shots">
+                <img className="shot-desktop" src="/capturas/constructora-escritorio.webp" alt="Demostración para una constructora vista en escritorio" width={1200} height={750} fetchPriority="high" decoding="async" />
+                <img className="shot-phone" src="/capturas/restaurante-movil.webp" alt="Demostración para un restaurante vista en celular" width={390} height={844} decoding="async" />
+              </div>
+              <figcaption>Demostraciones navegables de Naatia para negocios ficticios: una constructora y un restaurante.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="servicios" className="section benefits" aria-labelledby="servicios-title">
+          <div className="container">
+            <div className="head-block head-split">
+              <h2 id="servicios-title">Lo que tu página hace mientras atiendes</h2>
+              <p className="lead">Una página no vende sola. Sí hace más fácil que te conozcan y te escriban.</p>
+            </div>
+            <ol className="rows">
+              {benefits.map(([title, line]) => <li key={title}><h3>{title}</h3><p>{line}</p></li>)}
+            </ol>
+          </div>
+        </section>
+
+        <section id="demostraciones" className="section portfolio" aria-labelledby="portafolio-title">
+          <div className="container">
+            <div className="head-block head-split">
+              <h2 id="portafolio-title">Seis demostraciones navegables</h2>
+              <p className="lead">Sitios ficticios hechos por Naatia para seis sectores. Ninguno es un cliente real; todos son puntos de partida para el tuyo.</p>
+            </div>
+            <DemoIndex />
+          </div>
+        </section>
+
+        <section id="precios" className="section band-cantera pricing" aria-labelledby="precios-title">
+          <div className="container">
+            <div className="head-block head-split">
+              <h2 id="precios-title">Precios publicados, sin letra chica</h2>
+              <p className="lead">Pago único por desarrollo. Ves el precio más IVA y el total que pagarías.</p>
+            </div>
+            <div className="offers">
+              {packages.map((p) => (
+                <article key={p.id} className={p.featured ? "offer is-featured" : "offer"} aria-labelledby={`plan-${p.id}`}>
+                  <div className="offer-top">
+                    <h3 id={`plan-${p.id}`}>{p.name}</h3>
+                    {p.featured && <p className="offer-tag">Recomendado</p>}
+                  </div>
+                  <p className="offer-audience">{p.audience}</p>
+                  <p className="offer-price num">{p.from && <span className="offer-from">desde </span>}{mxn(p.price)}<span className="offer-unit">MXN más IVA</span></p>
+                  <p className="offer-total num">Total con IVA: {p.from ? "desde " : ""}{mxn(withIva(p.price), true)}</p>
+                  <p className="offer-time">{p.payment}. Entrega estimada: {p.time}.</p>
+                  <ul className="offer-highlights">{p.highlights.map((x) => <li key={x}>{x}</li>)}</ul>
+                  <Link className={p.featured ? "btn btn-primary" : "btn btn-secondary"} href={`/?paquete=${p.id}#cotizar`}>Cotizar {p.short}</Link>
+                  <details className="offer-details">
+                    <summary>Todo lo que incluye y lo que no</summary>
+                    <h4>Incluye</h4>
+                    <ul>{p.includes.map((x) => <li key={x}>{x}</li>)}</ul>
+                    <h4>No incluye</h4>
+                    <ul className="excludes">{p.excludes.map((x) => <li key={x}>{x}</li>)}</ul>
+                    {p.id === "ecommerce" && <p>La plataforma se elige según tu negocio. Las funciones especiales se cotizan por separado.</p>}
+                  </details>
+                </article>
+              ))}
+            </div>
+
+            <div className="compare-wrap" role="region" aria-labelledby="compara-title" tabIndex={0}>
+              <table className="compare">
+                <caption id="compara-title">Diferencias entre paquetes</caption>
+                <thead><tr><th scope="col"><span className="visually-hidden">Concepto</span></th>{packages.map((p) => <th scope="col" key={p.id}>{p.short}</th>)}</tr></thead>
+                <tbody>
+                  {comparison.map((row) => <tr key={row.label}><th scope="row">{row.label}</th>{row.values.map((v, i) => <td key={i}>{v}</td>)}</tr>)}
+                </tbody>
+              </table>
+              <div className="compare-mobile">
+                {packages.map((p, i) => (
+                  <dl key={p.id}>
+                    <dt className="compare-mobile-name">{p.short}</dt>
+                    {comparison.map((row) => <div key={row.label}><dt>{row.label}</dt><dd>{row.values[i]}</dd></div>)}
+                  </dl>
+                ))}
+              </div>
+              <p className="compare-note">* Formulario cuando exista infraestructura compatible y aviso de privacidad. Analytics y Search Console con tus cuentas y el consentimiento requerido.</p>
+            </div>
+
+            <div className="apart">
+              <h3>Lo que se paga aparte</h3>
+              <dl>
+                <div><dt>Dominio</dt><dd>Lo compras tú y queda a tu nombre; nosotros lo configuramos. Un .com o .com.mx suele costar {DOMAIN_REFERENCE}, según proveedor. No garantizamos ese precio.</dd></div>
+                <div><dt>Alojamiento</dt><dd>Usamos alojamiento estático con uso comercial, como Cloudflare Pages. Si tu sitio cabe en un plan gratuito compatible, no pagas suscripción al inicio. Todo servicio de pago lo apruebas y lo pagas tú.</dd></div>
+                <div><dt>Tiendas</dt><dd>Shopify o Tiendanube cobran su suscripción, temas, aplicaciones y comisiones directamente a la persona dueña de la tienda.</dd></div>
+                <div><dt>Forma de pago</dt><dd>60% de anticipo para empezar y 40% al aprobar, antes de publicar. Revisas una versión de demostración antes de liquidar.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <section id="proceso" className="section process" aria-labelledby="proceso-title">
+          <div className="container">
+            <div className="head-block head-split">
+              <h2 id="proceso-title">60% para empezar, 40% al publicar</h2>
+              <p className="lead">Así trabajamos: ocho pasos en cuatro etapas. El plazo corre cuando tenemos anticipo, textos, logotipo, fotos, accesos y alcance confirmado.</p>
+            </div>
+            <ol className="stages">
+              {processStages.map((s) => (
+                <li key={s.title}>
+                  <h3>{s.title}</h3>
+                  <ul>{s.steps.map((x) => <li key={x}>{x}</li>)}</ul>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section id="mantenimiento" className="section band-deep upkeep" aria-labelledby="mantenimiento-title">
+          <div className="container">
+            <div className="head-block head-split">
+              <h2 id="mantenimiento-title">Tu página sigue siendo tuya</h2>
+              <p className="lead">Después de publicar, el mantenimiento es opcional y mes a mes. Puedes no contratarlo.</p>
+            </div>
+            <div className="plans">
+              {maintenance.map((m) => (
+                <article key={m.id} className="plan" aria-labelledby={`plan-${m.id}`}>
+                  <h3 id={`plan-${m.id}`}>{m.name}</h3>
+                  <p className="plan-price num">{mxn(m.price)}<span> MXN más IVA al mes</span></p>
+                  <ul>{m.features.map((f) => <li key={f}>{f}</li>)}</ul>
+                  <Link className="text-link" href={`/?paquete=orientacion&plan=${m.id}#cotizar`}>Preguntar por {m.name.replace("Naatia ", "")}</Link>
+                </article>
+              ))}
+            </div>
+            <div className="upkeep-foot">
+              <ul className="terms">{maintenanceTerms.map((t) => <li key={t}>{t}</li>)}</ul>
+              <div>
+                <table className="extras">
+                  <caption>Servicios adicionales, precios de referencia más IVA</caption>
+                  <tbody>{extras.map(([name, price]) => <tr key={name}><th scope="row">{name}</th><td className="num">desde {mxn(price)}</td></tr>)}</tbody>
+                </table>
+                <p className="extras-note">Cada servicio tiene un alcance definido. La administración anual no incluye lo que cobra el registrador o el proveedor de alojamiento. Integraciones complejas, sistemas a medida, automatizaciones, aplicaciones y bases de datos se cotizan individualmente.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="preguntas" className="section faq" aria-labelledby="preguntas-title">
+          <div className="container faq-grid">
+            <div className="head-block">
+              <h2 id="preguntas-title">Preguntas frecuentes</h2>
+              <p className="lead">Lo que conviene saber antes de contratar.</p>
+            </div>
+            <div className="faq-list">
+              {faqs.map(([q, a]) => (
+                <details key={q}>
+                  <summary><h3>{q}</h3></summary>
+                  <p>{a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="cotizar" className="section close" aria-labelledby="cotizar-title">
+          <div className="container close-grid">
+            <div className="close-text">
+              <h2 id="cotizar-title" className="display-s">Cuéntanos de tu negocio.</h2>
+              <p className="lead">Elige un paquete y envíanos el mensaje. Te respondemos con alcance, precio y plazo.</p>
+              <ol className="close-steps">
+                <li><strong>Nos cuentas tu idea.</strong> Qué vendes y qué necesitas.</li>
+                <li><strong>Revisamos el alcance.</strong> Te decimos precio y plazo por escrito.</li>
+                <li><strong>Decides sin presión.</strong> Cotizar no es contratar.</li>
+              </ol>
+            </div>
+            <Suspense fallback={<p>Cargando opciones…</p>}><QuoteForm /></Suspense>
+          </div>
+        </section>
+      </main>
+      <Footer credits={credits} />
+      <WhatsAppFloat />
+    </>
+  );
+}

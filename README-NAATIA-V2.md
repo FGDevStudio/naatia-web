@@ -1,48 +1,29 @@
-# Naatia — sitio comercial v2
+# Naatia — sitio comercial
 
-Sitio de ventas de Naatia, construido con Next.js 16, TypeScript, React y Tailwind CSS. **Este branch no se integra a producción sin aprobación del propietario.** El proyecto autorizado es exclusivamente `FGDevStudio/naatia-web`, asociado con `naatia.com.mx`; nunca se modifica `portfolio-fernando`.
+Sitio de ventas de Naatia (Next.js 16, React 19, TypeScript, Tailwind 4) exportado como sitio estático. **Ninguna rama se publica en producción sin aprobación del propietario.** Proyecto autorizado: `FGDevStudio/naatia-web` y el proyecto de Vercel `naatia-web` (solo vistas previas).
 
 ## Qué contiene
-- Portada comercial con planes Start ($2,990 + IVA), Business ($4,990 + IVA), Catalog ($6,490 + IVA).
-- Tarifas adicionales y tres planes de mantenimiento: Care ($299), Plus ($599), Pro ($999).
-- Tres páginas demo ficticias: dental, construcción/remodelación y detailing automotriz.
-- Formulario con campos obligatorios, validación en navegador y servidor, honeypot y límite básico por instancia.
-- Captura de UTM por sesión: source, medium, campaign, content, term; también identificadores de demo/plan.
-- SEO, sitemap, robots, Open Graph, JSON-LD Organization, redirecciones desde URLs anteriores.
-- Logo original de Naatia copiado de `img/logo-naatia.png` a `public/logo-naatia.png` (mismo blob GitHub).
-- Fotografías de demostración de Pexels: fotos 6809645 (Pavel Danilyuk), 5493654 (trabajadores de construcción) y 6873129 (Tima Miroshnichenko). Confirmar la licencia y disponibilidad antes del lanzamiento.
-- Los nombres de empresas de las demos son ficticios. Nunca publicarlos como clientes.
 
-## Instalación y pruebas
+- Portada comercial: hero con precio de entrada, beneficios, portafolio de seis demostraciones, precios con IVA, proceso, mantenimiento opcional y servicios adicionales, preguntas frecuentes y cotizador por WhatsApp/Instagram.
+- Precios oficiales centralizados en `lib/site.ts` (Esencial $3,490, Profesional $5,990, E-commerce desde $12,990, Care $399/mes, Plus $799/mes, más IVA). Página, FAQ, términos, metadatos y datos estructurados leen de ahí.
+- Seis demostraciones navegables y ficticias en `/demostraciones/{clinica-dental, constructora, despacho-contable, inmobiliaria, taller-automotriz, restaurante}`. No reciben citas, pedidos ni pagos.
+- Fotografías de Wikimedia Commons (CC0, CC BY, CC BY-SA) en `public/photos`, con crédito en cada página donde aparecen. Capturas reales de las demos en `public/capturas`.
+- Sistema de diseño: `DESIGN.md`. Alojamiento, variables y UTM: `docs/ALOJAMIENTO-COMERCIAL.md`.
+- Los archivos HTML antiguos de la raíz (`index.html`, `servicios.html`, etc.) no se publican; se conservan como historial. Sus URL redirigen a la portada.
+
+## Comandos
+
 ```bash
 npm install
 npm run typecheck
-npm run build
+npm run build      # exporta a out/
 npm run dev
 ```
-Visitar `/`, `/#precios`, `/#cotizar`, las tres rutas `/demostraciones/{slug}`, `/aviso-de-privacidad`, `/terminos-y-condiciones`, `/robots.txt` y `/sitemap.xml`.
 
-## Configuración imprescindible para que funcione el formulario
-No existe actualmente ningún proveedor de correo ni variables de entorno en el proyecto Vercel. El formulario **no simula éxito**: devuelve `503` hasta configurarlo.
+## Reglas comerciales que el código respeta
 
-Se propuso usar Resend (API HTTPS; sin instalar SDK) sujeto a la aprobación del propietario:
-1. Crear/verificar el dominio remitente en el proveedor de correo que elija el propietario. No modificar DNS sin aprobación explícita.
-2. En Vercel → `naatia-web` → Environment Variables, configurar:
-   - `RESEND_API_KEY`: token secreto del servicio.
-   - `CONTACT_FROM_EMAIL`: remitente verificado que pueda utilizarse en el servicio.
-   - `CONTACT_TO_EMAIL`: buzón real donde llegarán las solicitudes de cotización.
-3. No colocar credenciales en GitHub, código o documentación.
-4. Completar el aviso de privacidad con nombre completo/razón social del responsable, medio de contacto para ARCO, plazos y terceros. Solicitar revisión legal local.
-5. Probar el formulario real en la vista previa después de configurarlo, con un email de prueba y comprobar que llegó antes del lanzamiento.
-6. Activar un rate limiter distribuido o protección anti-bots si aumenta el volumen; el Map en memoria es solo una defensa básica por instancia.
-
-## Análisis y campañas
-Opcionalmente: `NEXT_PUBLIC_GA_MEASUREMENT_ID=G-...` y `NEXT_PUBLIC_META_PIXEL_ID=...`. Nunca inventar IDs. Las etiquetas se cargan únicamente si se configuran. Para seguimiento de campañas usar URL como:
-`https://www.naatia.com.mx/?utm_source=instagram&utm_medium=paid&utm_campaign=lanzamiento`.
-Los UTM se guardan por sesión en el navegador y se adjuntan al correo del prospecto. No se almacena una base de datos, ni se usan cookies de terceros por defecto. Revisar requisitos de consentimiento para analítica/publicidad antes de habilitar píxeles.
-
-## Alojamiento comercial
-El proyecto Vercel del usuario se encuentra en plan **Hobby**, cuya política de uso indica **uso personal no comercial**. Naatia es un negocio comercial. Antes de publicar/promocionar la nueva versión en producción elegir una opción que autorice explícitamente uso comercial (por ejemplo Pro, con aprobación de costos, o hosting alternativo que soporte Next.js). No cambiar equipo, plan, DNS ni dominio sin autorización.
-
-## Condiciones de negocio
-El sitio indica 60% de anticipo y 40% contra aprobación antes de publicar. Los plazos comienzan cuando llegan el anticipo y todos los materiales del cliente. Dominio, hosting, licencias, consumo externo y renovaciones se cotizan por separado. No se prometen resultados comerciales ni posiciones garantizadas.
+- No se inventan números de WhatsApp, testimonios, clientes, métricas ni datos fiscales.
+- Mientras `NEXT_PUBLIC_NAATIA_WHATSAPP` no tenga un número válido, todo contacto va a Instagram @naatiamx.
+- No hay formularios que recopilen datos personales ni etiquetas publicitarias sin consentimiento.
+- Un clic de contacto se mide como intención, nunca como venta.
+- Dominio y alojamiento de pago se cobran aparte; el dominio queda a nombre del cliente.

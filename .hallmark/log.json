@@ -1,0 +1,44 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Stat-Led",
+  "theme": "brand",
+  "axes": "dark/high-contrast-serif/chromatic-teal",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "index columns",
+  "imagery": "product captures + Wikimedia library photos in demos",
+  "photos": [
+   "Construction_workers_in_Mexico.jpg",
+   "Dried_chillies_2.jpg",
+   "The_Stethoscope,_Peru.jpg",
+   "Texas_Instruments_Longines_Symphonette_Calculator_1st_version.jpg",
+   "342_East_Church_Street_Frederick_MD1.jpg",
+   "Railway_workshop_museum_exhibition_in_Ljubljana,_Slovenia.jpg"
+  ],
+  "entry": "one reveal on the hero phone capture",
+  "fingerprint": "obsidiana/cantera/jade Gloock+Hanken price-as-figure",
+  "sections": [
+   "hero",
+   "benefits rows",
+   "demo index",
+   "pricing band",
+   "steps",
+   "maintenance",
+   "faq",
+   "quote builder",
+   "footer"
+  ],
+  "signature": "entry price $3,490 as the hero figure beside real demo captures",
+  "waived": [
+   "44c",
+   "47b",
+   "71",
+   "59 (demos)"
+  ],
+  "prompt": "Naatia web studio sales page for Mexican SMBs, request a quote",
+  "date": "2026-11-30"
+ }
+]

@@ -1,20 +1,45 @@
 "use client";
 import Link from "next/link";
-import Image from "next/image";
-import {useState} from "react";
+import { useEffect, useRef, useState } from "react";
 
-export default function Header(){
- const [open,setOpen]=useState(false);
- const nav=[["Servicios","/#servicios"],["Paquetes","/#precios"],["Diseños","/#demostraciones"],["Preguntas","/#preguntas"]];
- return <header className="site-header"><div className="shell nav-shell">
-  <Link className="brand" href="/" onClick={()=>setOpen(false)} aria-label="Naatia — inicio">
-   <Image src="/logo-naatia.png" alt="Logo original Naatia" width={48} height={48} priority />
-   <span><strong>Naatia</strong><small>Estudio de desarrollo web</small></span>
-  </Link>
-  <nav className={open?"nav-links is-open":"nav-links"} aria-label="Menú principal" id="main-navigation">
-   {nav.map(([name,href])=><Link href={href} key={name} onClick={()=>setOpen(false)}>{name}</Link>)}
-  </nav>
-  <Link className="btn btn-primary header-cta" href="/#cotizar" onClick={()=>setOpen(false)}>Cotiza tu web <span aria-hidden="true">↗</span></Link>
-  <button className="nav-toggle" type="button" aria-label={open?"Cerrar menú":"Abrir menú"} aria-expanded={open} aria-controls="main-navigation" onClick={()=>setOpen(x=>!x)}><span></span><span></span><span></span></button>
- </div></header>;
+
+const nav: [string, string][] = [
+  ["Servicios", "/#servicios"],
+  ["Portafolio", "/#demostraciones"],
+  ["Precios", "/#precios"],
+  ["Proceso", "/#proceso"],
+  ["Contacto", "/#cotizar"]
+];
+
+export default function Header() {
+  const [open, setOpen] = useState(false);
+  const [js, setJs] = useState(false);
+  useEffect(() => setJs(true), []);
+  const toggle = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); toggle.current?.focus(); } };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+  const close = () => setOpen(false);
+  return (
+    <header className="masthead">
+      <div className="container masthead-row">
+        <Link className="wordmark" href="/" onClick={close} aria-label="Naatia, inicio">
+          <img src="/logo-naatia-192.webp" alt="" width={48} height={48} />
+          <span>Naatia</span>
+        </Link>
+        <nav className={open ? "nav is-open" : "nav"} id="menu-principal" aria-label="Principal" data-js={js ? "" : undefined}>
+          <ul>
+            {nav.map(([name, href]) => <li key={name}><Link href={href} onClick={close}>{name}</Link></li>)}
+          </ul>
+        </nav>
+        <Link className="btn btn-primary masthead-cta" href="/#cotizar" onClick={close}>Cotizar</Link>
+        <button ref={toggle} className="nav-toggle" data-js={js ? "" : undefined} type="button" aria-expanded={open} aria-controls="menu-principal" onClick={() => setOpen((x) => !x)}>
+          {open ? "Cerrar" : "Menú"}
+        </button>
+      </div>
+    </header>
+  );
 }
