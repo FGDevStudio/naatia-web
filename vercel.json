@@ -69,6 +69,16 @@
       "source": "/demostraciones/detailing-automotriz",
       "destination": "/demostraciones/taller-automotriz",
       "permanent": true
+    },
+    {
+      "source": "/clientes",
+      "destination": "/#demostraciones",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/#preguntas",
+      "permanent": true
     }
   ]
 }
