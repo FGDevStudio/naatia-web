@@ -6,6 +6,8 @@ import Footer from "@/components/Footer";
 import QuoteForm from "@/components/QuoteForm";
 import DemoIndex from "@/components/DemoIndex";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import PlanTabs from "@/components/PlanTabs";
+import MobileCta from "@/components/MobileCta";
 import { packages, comparison, maintenance, maintenanceTerms, extras, faqs, processStages, mxn, withIva, LOWEST_PRICE, DOMAIN_REFERENCE, SITE_URL, type PhotoKey } from "@/lib/site";
 
 export const metadata: Metadata = { alternates: { canonical: SITE_URL + "/" } };
@@ -78,9 +80,10 @@ export default function Home() {
               <h2 id="precios-title">Precios publicados, sin letra chica</h2>
               <p className="lead">Pago único por desarrollo. Ves el precio más IVA y el total que pagarías.</p>
             </div>
-            <div className="offers">
+            <PlanTabs />
+            <div className="offers" id="paquetes">
               {packages.map((p) => (
-                <article key={p.id} className={p.featured ? "offer is-featured" : "offer"} aria-labelledby={`plan-${p.id}`}>
+                <article key={p.id} id={`oferta-${p.id}`} className={p.featured ? "offer is-featured" : "offer"} aria-labelledby={`plan-${p.id}`}>
                   <div className="offer-top">
                     <h3 id={`plan-${p.id}`}>{p.name}</h3>
                     {p.featured && <p className="offer-tag">Recomendado</p>}
@@ -88,7 +91,7 @@ export default function Home() {
                   <p className="offer-audience">{p.audience}</p>
                   <p className="offer-price num">{p.from && <span className="offer-from">desde </span>}{mxn(p.price)}<span className="offer-unit">MXN más IVA</span></p>
                   <p className="offer-total num">Total con IVA: {p.from ? "desde " : ""}{mxn(withIva(p.price), true)}</p>
-                  <p className="offer-time">{p.payment}. Entrega estimada: {p.time}.</p>
+                  <p className="offer-time">{p.payment}. Entrega estimada: {p.time}. Garantía de 30 días.</p>
                   <ul className="offer-highlights">{p.highlights.map((x) => <li key={x}>{x}</li>)}</ul>
                   <Link className={p.featured ? "btn btn-primary" : "btn btn-secondary"} href={`/?paquete=${p.id}#cotizar`}>Cotizar {p.short}</Link>
                   <details className="offer-details">
@@ -214,6 +217,7 @@ export default function Home() {
       </main>
       <Footer credits={credits} />
       <WhatsAppFloat />
+      <MobileCta />
     </>
   );
 }
