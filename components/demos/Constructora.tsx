@@ -20,7 +20,7 @@ export default function Constructora() {
         <nav aria-label="Demostración"><a href="#servicios">Servicios</a><a href="#obras">Obras</a><a href="#empresa">Empresa</a></nav>
       </header>
       <section className="db-hero">
-        <Photo k="workersMexico" alt="Siluetas de trabajadores de la construcción sobre una estructura de varilla" className="db-hero-img" priority />
+        <Photo k="workersMexico" alt="Siluetas de trabajadores de la construcción sobre una estructura de varilla" className="db-hero-img" priority sizes="100vw" />
         <div className="db-hero-text">
           <h1>Construimos con planos claros</h1>
           <p>Presupuesto por partidas, calendario de obra y un responsable que te contesta.</p>

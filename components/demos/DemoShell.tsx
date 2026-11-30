@@ -34,5 +34,6 @@ export default function DemoShell({ slug, theme, credits, children }: { slug: st
 
 export function Photo({ k, alt, className, priority = false, sizes }: { k: PhotoKey; alt: string; className?: string; priority?: boolean; sizes?: string }) {
   const p = photos[k];
-  return <img className={className} src={p.src} alt={alt} width={p.w} height={p.h} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async" sizes={sizes} />;
+  const small = p.src.replace("-1920.webp", "-800.webp");
+  return <img className={className} src={p.src} srcSet={`${small} 800w, ${p.src} 1600w`} sizes={sizes || "(max-width: 60rem) 100vw, 50vw"} alt={alt} width={p.w} height={p.h} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async" />;
 }

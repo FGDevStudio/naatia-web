@@ -14,7 +14,7 @@ export default function Restaurante() {
         <nav aria-label="Demostración"><a href="#menu">Menú</a><a href="#lugar">El lugar</a></nav>
       </header>
       <section className="dc-hero">
-        <Photo k="chillies" alt="Montón de chiles secos rojos" className="dc-hero-img" priority />
+        <Photo k="chillies" alt="Montón de chiles secos rojos" className="dc-hero-img" priority sizes="100vw" />
         <div className="dc-hero-text">
           <h1>Cocina de barrio, hecha al momento.</h1>
           <p>Tortillas a mano, salsas del día y una carta de temporada.</p>

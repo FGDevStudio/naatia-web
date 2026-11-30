@@ -113,10 +113,10 @@ export default function Home() {
               </table>
               <div className="compare-mobile">
                 {packages.map((p, i) => (
-                  <dl key={p.id}>
-                    <dt className="compare-mobile-name">{p.short}</dt>
-                    {comparison.map((row) => <div key={row.label}><dt>{row.label}</dt><dd>{row.values[i]}</dd></div>)}
-                  </dl>
+                  <div key={p.id} className="compare-mobile-item">
+                    <p className="compare-mobile-name">{p.short}</p>
+                    <dl>{comparison.map((row) => <div key={row.label}><dt>{row.label}</dt><dd>{row.values[i]}</dd></div>)}</dl>
+                  </div>
                 ))}
               </div>
               <p className="compare-note">* Formulario cuando exista infraestructura compatible y aviso de privacidad. Analytics y Search Console con tus cuentas y el consentimiento requerido.</p>
